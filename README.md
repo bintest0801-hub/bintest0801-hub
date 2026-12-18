@@ -11,19 +11,20 @@ I'm looking for an **IC design internship** where I can learn real industry flow
 
 | Area | What I've worked with |
 |---|---|
-| **Digital front-end** | Verilog, FSM / Control Unit–Datapath architecture, testbenches, Xilinx Vivado (synthesis & implementation) |
+| **Digital front-end** | Verilog, FSM / Control Unit–Datapath architecture, testbenches, Xilinx Vivado (simulation, synthesis, implementation) |
 | **Digital back-end** | Cadence **Genus** (SDC, synthesis) and **Innovus** (pad ring, floorplan, power planning, placement, CTS with NDR, NanoRoute), multi-corner timing (setup/hold) |
-| **Analog layout** | Cadence **Virtuoso** (schematic, layout), **Assura** (DRC / LVS), MIM capacitors, multi-finger current mirrors |
-| **Analysis** | Transistor-level schematic analysis: current mirrors, rail-to-rail comparator, SR latch, CMOS gates; ramp slope / timing calculations |
+| **Analog layout** | Cadence **Virtuoso** (layout), **Assura** (DRC / LVS), MIM capacitors, multi-finger current mirrors |
+| **Analysis** | Transistor-level analysis of a given schematic: current mirrors, rail-to-rail comparator, SR latch, CMOS gates; ramp slope / timing calculations |
 
 ## 📂 IC Projects
 
 | Project | Tech | Highlights |
 |---|---|---|
-| 🚦 [Traffic Light Controller – RTL to layout](https://github.com/bintest0801-hub/traffic-light-controller-gpdk045) | GPDK045 (45 nm), Genus, Innovus | 3-mode controller, 169 cells after synthesis, 100 MHz constraints, CTS, routing, DRC/connectivity clean |
-| ⏱️ [RAMP_V3 – Analog layout](https://github.com/bintest0801-hub/ramp-v3-analog-layout-gpdk090) | gpdk090 (90 nm), Virtuoso, Assura | ~42 transistors + 2 MIM caps, 75.21 × 14.75 µm, DRC 0 errors, LVS match |
+| 🚦 [Traffic Light – Physical Design](https://github.com/bintest0801-hub/traffic-light-physical-design) | GPDK045 (45 nm), Genus, Innovus | RTL to layout: synthesis, pad ring, floorplan, CTS, routing, DRC/connectivity clean |
+| 🧩 [Traffic Light – RTL & FPGA](https://github.com/bintest0801-hub/traffic-light-rtl-fpga) | Verilog, Vivado, Artix-7 | Control Unit–Datapath FSM, 10 directed testbenches, FPGA implementation at 100 MHz |
+| ⏱️ [RAMP_V3 – Analog Layout](https://github.com/bintest0801-hub/ramp-v3-analog-layout) | gpdk090 (90 nm), Virtuoso, Assura | Layout of a ramp-based timing circuit (~42 transistors, 2 MIM caps), 75.21 × 14.75 µm, DRC clean, LVS match |
 
-*Both are university course projects done in teams of 3.*
+*University course projects done in teams of 3.*
 
 ## 🔧 Embedded Projects
 
