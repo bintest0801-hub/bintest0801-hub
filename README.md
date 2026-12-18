@@ -17,4 +17,7 @@ specializing in Semiconductor IC Design. Looking for an IC design internship.
 | RAMP_V3 timing circuit (analog layout) | gpdk090 (90 nm), Virtuoso, Assura | ~42 transistors + MIM caps, 75.21 × 14.75 µm, DRC 0 / LVS match |
 
 ## Embedded Projects
-(giữ bảng 3 dự án hiện có)
+Project	Tech	Description
+🚗 AGV Line Follower	ESP32-S3, PID, WebSocket	Autonomous line-following robot
+🌡️ Fan Temperature Control	STM32, PWM, UART	Auto fan speed control via temperature
+📡 IoT Temperature Monitor	ESP8266, WiFi, LCD	Wireless temperature monitoring system
