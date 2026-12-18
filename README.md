@@ -1,26 +1,20 @@
 # Hi, I'm Bình 👋
 
-🎓 Electronics & Telecommunications Engineer - Hanoi University of Industry (HAUI)  
-🔧 Interested in: Embedded Systems, IoT, Automatic Control  
-📍 Hanoi, Vietnam  
-📧 bintest0801@gmail.com
+Electronics & Telecommunications student at Hanoi University of Industry (HAUI),
+specializing in Semiconductor IC Design. Looking for an IC design internship.
 
----
+📍 Hanoi, Vietnam · 📧 bintest0801@gmail.com
 
-## 🛠️ Technical Skills
+## IC Design
+- **Digital:** Verilog, FSM design, Cadence Genus (synthesis), Innovus (floorplan, CTS, routing), Xilinx Vivado
+- **Analog:** Cadence Virtuoso (schematic, layout), Assura (DRC/LVS), MIM capacitors, current mirrors
+- **Flow:** RTL → synthesis → place & route → DRC/connectivity checks
 
-- **Microcontroller:** ESP32-S3
-- **Programming:** C/C++ (Arduino Framework)
-- **Algorithm:** PID Control (hands-on tuning)
-- **Hardware:** Sensor circuit design, schematic reading
-- **Protocol:** UART, I2C, SPI (basic)
-
----
-
-## 📂 My Projects
-
-| Project | Tech | Description |
+## IC Projects
+| Project | Tech | What I did |
 |---|---|---|
-| 🚗 [AGV Line Follower](https://github.com/bintest0801-hub/AGV-Line-Follower-Robot) | ESP32-S3, PID, WebSocket | Autonomous line-following robot |
-| 🌡️ [Fan Temperature Control](https://github.com/bintest0801-hub/stm32-fan-temperature-control) | STM32, PWM, UART | Auto fan speed control via temperature |
-| 📡 [IoT Temperature Monitor](https://github.com/bintest0801-hub/esp8266-iot-temperature-monitor) | ESP8266, WiFi, LCD | Wireless temperature monitoring system |
+| Traffic Light Controller (physical design) | GPDK045 (45 nm), Genus, Innovus | RTL synthesis, pad ring, floorplan, CTS, NanoRoute, DRC clean |
+| RAMP_V3 timing circuit (analog layout) | gpdk090 (90 nm), Virtuoso, Assura | ~42 transistors + MIM caps, 75.21 × 14.75 µm, DRC 0 / LVS match |
+
+## Embedded Projects
+(giữ bảng 3 dự án hiện có)
