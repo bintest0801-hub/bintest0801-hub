@@ -1,7 +1,6 @@
 # Hi, I'm Bình 👋
 
-Electronics & Telecommunications student at **Hanoi University of Industry (HaUI)**, in the Semiconductor IC Design engineering program (GPA 3.72/4.0).
-I'm looking for an **IC design internship** where I can learn real industry flows and decide between digital and analog specialization.
+Electronics & Telecommunications student at **Hanoi University of Industry (HaUI)**, in the Semiconductor IC Design engineering program.
 
 📍 Hanoi, Vietnam · 📧 [bintest0801@gmail.com](mailto:bintest0801@gmail.com)
 
